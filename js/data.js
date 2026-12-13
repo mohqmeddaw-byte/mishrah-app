@@ -27,7 +27,8 @@
       id: 'l1',
       title: 'التكاثر في البلطي: الزيادة السكانية وتربية جنس واحد',
       duration: 162,
-      media: { type: 'audio', src: M + 'lesson-1.m4a' },
+      media: { type: 'video', src: M + 'video-lesson-1.mp4', poster: M + 'video-lesson-1.jpg',
+        audio: M + 'lesson-1.m4a' },
       points: [
         'المشكلة الأساسية في تربية البلطي هي الزيادة السكانية بسبب النضج الجنسي المبكر والتكاثر المتكرر غير المنضبط، فتنتج أعداد كبيرة من الأسماك الصغيرة مع تنافس على الغذاء والمكان ونمو غير متجانس (تقزيم).',
         'الحل الأول: تربية جنس واحد (Monosex) ويكون كل الذكور عادة، لأن الذكور أسرع نموًا ولا تتكاثر داخل أحواض التسمين.',
@@ -82,7 +83,8 @@
       id: 'l2',
       title: 'الجمبري: الأنواع المستزرعة وأكل الأقران والتفريخ',
       duration: 191,
-      media: { type: 'audio', src: M + 'lesson-2.m4a' },
+      media: { type: 'video', src: M + 'video-lesson-2.mp4', poster: M + 'video-lesson-2.jpg',
+        audio: M + 'lesson-2.m4a' },
       points: [
         'من أهم الأنواع المستزرعة: الجمبري الأبيض الباسيفيكي Litopenaeus vannamei، والنمري الأسود Penaeus monodon، والياباني P. japonicus، والنمري الأخضر P. semisulcatus، وجمبري المياه العذبة العملاق Macrobrachium rosenbergii.',
         'النوع الأكثر استزراعًا عالميًا هو L. vannamei لأنه سريع النمو، يتقبل العلف الجاهز، يتحمل مدى واسع من الملوحة، ويصلح للكثافات العالية.',
@@ -127,7 +129,8 @@
       id: 'l3',
       title: 'القاروص والدنيس: نظم الاستزراع والتكاثر',
       duration: 188,
-      media: { type: 'audio', src: M + 'lesson-3.m4a' },
+      media: { type: 'video', src: M + 'video-lesson-3.mp4', poster: M + 'video-lesson-3.jpg',
+        audio: M + 'lesson-3.m4a' },
       points: [
         'القاروص الأوروبي Dicentrarchus labrax والدنيس Sparus aurata يُستزرعان أساسًا في أقفاص بحرية عائمة، مع إمكانية التربية في أحواض وبرك أرضية.',
         'الدنيس خنثى بروتاندري (Protandrous hermaphrodite): يعمل ذكرًا أولًا ثم يتحول إلى أنثى لاحقًا.',
@@ -165,7 +168,8 @@
       id: 'l4',
       title: 'فيروس VNN: السبب والأنماط الجينية والأعراض',
       duration: 190,
-      media: { type: 'audio', src: M + 'lesson-4.m4a' },
+      media: { type: 'video', src: M + 'video-lesson-4.mp4', poster: M + 'video-lesson-4.jpg',
+        audio: M + 'lesson-4.m4a' },
       points: [
         'VNN اختصار Viral Nervous Necrosis ويُسمى أيضًا التهاب الدماغ والشبكية الفيروسي (VER)، وهو مرض فيروسي يصيب الجهاز العصبي المركزي خصوصًا المخ والشبكية.',
         'المسبب هو Betanodavirus من عائلة Nodaviridae: فيروس غير مغلف، جينومه RNA مفرد موجب الاتجاه.',
@@ -206,7 +210,8 @@
       id: 'l5',
       title: 'VNN: التشخيص والمكافحة والأمن الحيوي',
       duration: 215,
-      media: { type: 'audio', src: M + 'lesson-5.m4a' },
+      media: { type: 'video', src: M + 'video-lesson-5.mp4', poster: M + 'video-lesson-5.jpg',
+        audio: M + 'lesson-5.m4a' },
       points: [
         'العينات المطلوبة: نسيج عصبي، خصوصًا المخ والعين/الشبكية، من أسماك مصابة حديثًا، مع الحفظ مبردًا؛ وفي الزريعة الصغيرة جدًا يمكن إرسال اليرقات كاملة حسب بروتوكول المعمل.',
         'الفحص التأكيدي الأساسي هو RT-PCR للكشف عن RNA الفيروس، ويساعده الهستوباثولوجي الذي يُظهر الفجوات والتنخر في المخ والشبكية.',
@@ -252,7 +257,8 @@
       id: 'l6',
       title: 'اللنفوسيستس: المسبب والتشخيص الميكروسكوبي',
       duration: 175,
-      media: { type: 'audio', src: M + 'lesson-6.m4a' },
+      media: { type: 'video', src: M + 'video-lesson-6.mp4', poster: M + 'video-lesson-6.jpg',
+        audio: M + 'lesson-6.m4a' },
       points: [
         'المسبب هو فيروس مرض اللنفوسيستس LCDV، فيروس DNA مزدوج كبير من عائلة Iridoviridae.',
         'الصورة الإكلينيكية: عقد ثؤلولية صلبة بيضاء إلى رمادية على الجلد والزعانف، وقد تبدو كتجمعات شبيهة بالقرنبيط.',
@@ -297,7 +303,8 @@
       id: 'l7',
       title: 'القاروص الفضي (Meagre): النضج والتفريخ المستحث',
       duration: 174,
-      media: { type: 'audio', src: M + 'lesson-7.m4a' },
+      media: { type: 'video', src: M + 'video-lesson-7.mp4', poster: M + 'video-lesson-7.jpg',
+        audio: M + 'lesson-7.m4a' },
       points: [
         'القاروص الفضي Argyrosomus regius قد يجد صعوبة في إتمام النضج النهائي للبويضات والتفريخ تحت ظروف الأسر.',
         'الحل في المفرخات هو التحفيز الهرموني للنضج النهائي والتبويض وإطلاق السائل المنوي.',
@@ -329,7 +336,8 @@
       id: 'l8',
       title: 'الهائمات النباتية والحيوانية وتغذية الزريعة',
       duration: 199,
-      media: { type: 'audio', src: M + 'lesson-8.m4a' },
+      media: { type: 'video', src: M + 'video-lesson-8.mp4', poster: M + 'video-lesson-8.jpg',
+        audio: M + 'lesson-8.m4a' },
       points: [
         'الهائمات النباتية كائنات مجهرية معلقة في الماء تقوم بالبناء الضوئي، وتشكل قاعدة الشبكة الغذائية وتنتج الأكسجين.',
         'الهائمات الحيوانية حيوانات صغيرة عائمة تشمل البروتوزوا ويرقات القشريات وغيرها، وتتغذى على الهائمات النباتية والجزيئات الصغيرة.',

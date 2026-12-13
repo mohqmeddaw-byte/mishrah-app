@@ -1,4 +1,4 @@
-const CACHE = 'mishrah-v1';
+const CACHE = 'mishrah-v2';
 const SHELL = [
   './', 'index.html', 'css/styles.css', 'js/data.js', 'js/icons.js', 'js/store.js',
   'js/views.js', 'js/quiz.js', 'js/app.js', 'manifest.webmanifest',
