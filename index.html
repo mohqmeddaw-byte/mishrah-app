@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>مِشرَح — منصة طلاب الطب البيطري</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
+<meta name="description" content="محاضرات مسجلة واختبارات قصيرة لطلاب الطب البيطري، بتجربة سريعة وبسيطة.">
+<meta name="theme-color" content="#FAF7EE">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="مِشرَح">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="preload" href="assets/fonts/Alexandria-700-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/IBMPlexSansArabic-400-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div id="boot">
+  <div class="boot__mark">
+    <svg width="58" height="58" viewBox="0 0 48 48" aria-hidden="true">
+      <rect width="48" height="48" rx="15" fill="#0B1F19"/>
+      <circle cx="24" cy="24" r="12.5" fill="none" stroke="#CBF35C" stroke-width="2.6"/>
+      <path d="M21 18.6l8.6 5.4-8.6 5.4z" fill="#CBF35C"/>
+    </svg>
+  </div>
+  <div class="boot__name">مِشرَح</div>
+  <div class="boot__bar"><i></i></div>
+</div>
+
+<div id="app">
+  <header class="topbar" id="topbar"></header>
+  <main id="view"></main>
+  <nav class="tabbar" id="tabbar" aria-label="التنقل"></nav>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+<canvas id="confetti"></canvas>
+
+<script src="js/data.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/store.js"></script>
+<script src="js/views.js"></script>
+<script src="js/quiz.js"></script>
+<script src="js/app.js"></script>
+<script>
+  (function () {
+    document.getElementById('tabbar').innerHTML = [
+      ['home', 'home', 'الرئيسية'], ['courses', 'book', 'الكورسات'],
+      ['progress', 'chart', 'تقدمي'], ['profile', 'user', 'حسابي']
+    ].map(function (t) {
+      return '<a class="tab" data-tab="' + t[0] + '" href="#/' + t[0] + '">' + window.icon(t[1]) + '<span>' + t[2] + '</span></a>';
+    }).join('');
+    var boot = document.getElementById('boot');
+    setTimeout(function () {
+      boot.classList.add('is-off');
+      setTimeout(function () { boot.remove(); }, 420);
+    }, 520);
+  })();
+</script>
+</body>
+</html>
